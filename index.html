@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portfolio of Nandini Modi, Computer Science Engineering student specializing in full-stack development and AI/ML.">
+  <meta name="theme-color" content="#0a0e27">
+  <title>Nandini Modi - Portfolio</title>
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/particles.css">
+  <link rel="stylesheet" href="css/cursor.css">
+  <link rel="stylesheet" href="css/timeline.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <!-- Skip to main content for accessibility -->
+  <a href="#hero" class="skip-link">Skip to main content</a>
+
+  <!-- Three.js Particle Background -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <canvas id="sparkle-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav-brand">NM</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <img src="assets/profile3.jpg" alt="Nandini Modi" class="profile-pic">
+      <h1 class="hero-title">
+        <span class="glitch" data-text="Nandini Modi">Nandini Modi</span>
+      </h1>
+      <p class="hero-subtitle">Aspiring Software Engineer</p>
+      <p class="hero-tagline">Building full-stack and AI-driven solutions</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+      </div>
+      <div class="scroll-indicator">
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Experience Section -->
+  <section id="about" class="about" aria-labelledby="about-heading">
+    <div class="container">
+      <h2 id="about-heading" class="section-title">About & Experience</h2>
+
+      <!-- Git Timeline Visualization -->
+      <div id="git-timeline" class="timeline-container"></div>
+
+      <!-- About Content -->
+      <div class="about-content">
+        <div class="about-text">
+          <h3>Who I Am</h3>
+          <p>I'm a Computer Science Engineering student at Vellore Institute of Technology, passionate about building
+            full-stack applications and exploring the intersection of software engineering and artificial intelligence.
+          </p>
+          <p>From AI-powered mock interview platforms to e-commerce systems and deep learning recommender engines, I
+            love turning ideas into working products. I enjoy writing clean, maintainable code and constantly picking up
+            new tools and cloud technologies along the way.</p>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number">8.37</span>
+            <span class="stat-label">CGPA</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">9+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">6+</span>
+            <span class="stat-label">Certifications</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills & Technologies Section -->
+  <section id="skills" class="skills" aria-labelledby="skills-heading">
+    <div class="container">
+      <h2 id="skills-heading" class="section-title">Skills & Technologies</h2>
+
+      <div class="skills-grid">
+        <!-- Languages -->
+        <div class="skill-category">
+          <div class="category-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Languages</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fab fa-java"></i>
+                <span>Java</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fab fa-python"></i>
+                <span>Python</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fas fa-terminal"></i>
+                <span>C++</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="75"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fab fa-js"></i>
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frameworks & Libraries -->
+        <div class="skill-category">
+          <div class="category-icon">
+            <i class="fas fa-layer-group"></i>
+          </div>
+          <h3>Frameworks & Libraries</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fab fa-react"></i>
+                <span>React</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fab fa-node-js"></i>
+                <span>Node.js / Express.js</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fas fa-leaf"></i>
+                <span>MongoDB</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="75"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fas fa-database"></i>
+                <span>SQL</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="75"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tools & Platforms -->
+        <div class="skill-category">
+          <div class="category-icon">
+            <i class="fas fa-tools"></i>
+          </div>
+          <h3>Tools & Platforms</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fab fa-git-alt"></i>
+                <span>Git</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fab fa-aws"></i>
+                <span>AWS (IAM, EC2, S3)</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="70"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fas fa-code-branch"></i>
+                <span>VS Code / IntelliJ</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="80"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-header">
+                <i class="fas fa-sitemap"></i>
+                <span>DBMS / Computer Networks</span>
+              </div>
+              <div class="skill-bar">
+                <div class="skill-progress" data-progress="75"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase Section -->
+  <section id="projects" class="projects" aria-labelledby="projects-heading">
+    <div class="container">
+      <h2 id="projects-heading" class="section-title">Projects</h2>
+
+      <div class="projects-grid">
+        <!-- Project Card 1 -->
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-microphone"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/Nandinimodii/GoPrep--AI-mock-interview" class="project-link" aria-label="View code"
+                  target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>GoPrep</h3>
+            <p>AI-powered mock interview platform built with React, TypeScript, and the Vapi SDK for real-time voice
+              interaction. Uses Firebase Authentication and Firestore for secure user management, and generates
+              personalized AI-driven feedback on interview performance.</p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Firebase</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 2 -->
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-car"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/Nandinimodii/KarZone" class="project-link" aria-label="View code"
+                  target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>KarZone</h3>
+            <p>E-commerce platform for renting cars and bikes, with secure authentication, role-based access control,
+              and vehicle listing management. Features a responsive React UI with search and filters, backed by Node.js,
+              Express.js, and MongoDB for booking and pricing workflows.</p>
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">MongoDB</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project Card 3 -->
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-tshirt"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/Nandinimodii/Fashion-Recommender-System" class="project-link"
+                  aria-label="View code" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i>
+                  Code</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Fashion Recommender System</h3>
+            <p>AI-driven recommender system that suggests visually similar outfits from user-uploaded images, using CNNs
+              with ResNet50 transfer learning for feature extraction and Cosine Similarity / Nearest Neighbour for
+              personalized recommendations, with a Streamlit interface.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">CNN / ResNet50</span>
+              <span class="tag">Streamlit</span>
+            </div>
+          </div>
+        </article>
+        <!-- Project Card 4 -->
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-shopping-cart"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/Nandinimodii/ecommerce-product-page" class="project-link" aria-label="View code"
+                  target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Ecommerce Product Page</h3>
+            <p>A responsive product page built with vanilla JavaScript, HTML, and CSS, showcasing clean UI structure and
+              interactive product display for an online storefront.</p>
+            <div class="project-tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">UI/UX</span>
+            </div>
+          </div>
+        </article>
+        <!-- Project Card 5 -->
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-book"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/Nandinimodii/BookList" class="project-link" aria-label="View code" target="_blank"
+                  rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>BookList</h3>
+            <p>A full-stack book list application with a separate client and backend, allowing users to browse, add, and manage
+              a personal collection of books.</p>
+            <div class="project-tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">React</span>
+              <span class="tag">Node.js</span>
+            </div>
+          </div>
+        </article>
+        <!-- Project Card 6 -->
+        <article class="project-card">
+          <div class="project-image">
+            <div class="project-placeholder">
+              <i class="fas fa-shield-virus"></i>
+            </div>
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="https://github.com/Nandinimodii/ransomeware.protection" class="project-link" aria-label="View code"
+                  target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <h3>Ransomware Detection using LSTM</h3>
+            <p>A machine learning model for ransomware detection built with an LSTM neural network, trained on behavioral data
+              to identify malicious activity patterns.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">LSTM</span>
+              <span class="tag">Machine Learning</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <h2 id="contact-heading" class="section-title">Get In Touch</h2>
+
+      <div class="contact-content">
+        <div class="contact-info">
+          <p class="contact-intro">I'm always open to discussing new opportunities, collaborations, or just connecting
+            with fellow tech enthusiasts. Feel free to reach out!</p>
+
+          <div class="contact-methods">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:nandinimodi1177@gmail.com">nandinimodi1177@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <a href="tel:+918738925708">+91 8738925708</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-linkedin"></i>
+              <div>
+                <h4>LinkedIn</h4>
+                <a href="https://www.linkedin.com/in/nandini-modi-968615259/" target="_blank"
+                  rel="noopener noreferrer">linkedin.com/in/nandini-modi-968615259/</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fab fa-github"></i>
+              <div>
+                <h4>GitHub</h4>
+                <a href="https://www.github.com/Nandinimodii" target="_blank"
+                  rel="noopener noreferrer">github.com/Nandinimodii</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>&copy; 2025 Nandini Modi. Built with Three.js & vanilla JavaScript.</p>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/nandinimodi" target="_blank" rel="noopener noreferrer"
+            aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+          </a>
+          <a href="https://www.github.com/Nandinimodii" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: Load Three.js and GSAP from CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+  <!-- Custom Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/scroll-animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
